@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OJT Portfolio - Your Name</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Roboto', sans-serif;
+    }
+
+    body {
+      background-color: #f5f5f5;
+      color: #333;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    header {
+      background-color: #1e3a8a;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    nav {
+      margin-top: 10px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      font-weight: bold;
+      color: white;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #fbbf24;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      text-align: center;
+      color: #1e3a8a;
+    }
+
+    /* About */
+    #about p {
+      text-align: center;
+      max-width: 800px;
+      margin: auto;
+      line-height: 1.6;
+    }
+
+    /* Resume */
+    .resume-container {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .resume-item {
+      background: white;
+      padding: 15px 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .resume-item h3 {
+      color: #1e3a8a;
+      margin-bottom: 5px;
+    }
+
+    /* Portfolio */
+    .projects-container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .project-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      width: 300px;
+      padding: 20px;
+      transition: transform 0.3s;
+    }
+
+    .project-card:hover {
+      transform: scale(1.05);
+    }
+
+    .project-card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+
+    .project-card h3 {
+      margin-bottom: 10px;
+      color: #1e3a8a;
+    }
+
+    .project-card p {
+      font-size: 0.95rem;
+      line-height: 1.4;
+    }
+
+    /* Contact */
+    #contact form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    #contact input, #contact textarea {
+      padding: 10px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 1rem;
+    }
+
+    #contact button {
+      padding: 10px;
+      background-color: #1e3a8a;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    #contact button:hover {
+      background-color: #fbbf24;
+      color: black;
+    }
+
+    footer {
+      background-color: #1e3a8a;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+    }
+
+    @media (max-width: 768px) {
+      .projects-container {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Jether D. Seraspe</h1>
+    <p>OJT Portfolio </p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#resume">Resume</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    
+  </header>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hello! I am <b>Jether D. Seraspe</b>, currently undergoing my On-the-Job Training at Registrar Office. I have experience in Data management and system organization, and I am passionate about learning and contributing to real projects. My goal is to develop my professional skills and gain valuable experience.
+    </p>
+  </section>
+  <div class="projects-container">
+      <div class="project-card">
+        <img src="c:\Users\ALEXA RAMOS\Downloads\f057aa23-cb02-4728-bf58-f68b28451bd4.jfif" alt="Project 1">  
+        <h3></h3>
+        <p></p>
+      </div>
+      <div class="project-card">
+        <img src="c:\Users\ALEXA RAMOS\Downloads\275ba919-f507-4c48-8751-6b0df8635567.jfif" alt="Project 2">
+        <h3></h3>
+        <p></p>
+      </div>
+      <div class="project-card">
+        <img src="c:\Users\ALEXA RAMOS\Downloads\f505d0bf-2ec2-43f9-aa1c-3bd063881f7a.jfif" alt="Project 3">
+        <h3></h3>
+        <p></p>
+      </div>
+    </div>
+
+
+  <!-- Resume Section -->
+  <section id="resume">
+    <h2>Resume</h2>
+    <div class="resume-container">
+      <div class="resume-item">
+       <h3>Personal Information</h3>
+       <b><p>Jether D.Seraspe</p>
+        <p>BSCS-4C</p>
+        <p>July 26, s002</p>
+        <p>22 yo</p>
+        <p>Male</p>
+        <p>Sabang,Lingig Surigao del Sur</p></b>
+      </div>
+      <div class="resume-item">
+        <h3>Education</h3>
+
+       <b><p>NEMSU-North Eastern Mindanao State University</p>
+        <p>BS Computer Science</p>
+        <p>2025-2026</p></b>
+      </div>
+      <div class="resume-item">
+        <h3>OJT Experience</h3>
+        <b><p> Registrar Office</p>
+        <p>Intern</p></b>
+      </div>
+      <div class="resume-item">
+        <h3>Skills</h3>
+       <b> <p>Communication Skills</p>
+        <p>Basic Knowledge of Programming and other language</p>
+        <p>HTMLS,CSS</p></b>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="projects-container">
+      <div class="project-card">
+        <img src="c:\Users\ALEXA RAMOS\Downloads\716fb953-1d56-499a-8b2c-4858e102fd99.jfif" alt="Project 1">
+        <h3></h3>
+        <p></p>
+      </div>
+      <div class="project-card">
+        <img src="c:\Users\ALEXA RAMOS\Downloads\a68af2a0-dc11-4737-a08f-79c2fc2b4232.jfif" alt="Project 2">
+        <h3></h3>
+        <p></p>
+      </div>
+      <div class="project-card">
+        <img src="c:\Users\ALEXA RAMOS\Downloads\b6938d34-dddc-4fca-bd6e-0e40ae0d975a.jfif" alt="Project 3">
+        <h3></h3>
+        <p></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form action="mailto:your.email@example.com" method="post" enctype="text/plain">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Jether Seraspe. All rights reserved.
+  </footer>
+
+</body>
+</html>
